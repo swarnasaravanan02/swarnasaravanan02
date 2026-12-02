@@ -37,8 +37,8 @@
 - Become a skilled UI/UX Designer and Web Developer.
 
 ### 🤝 Connect With Me
-- **LinkedIn:** Add your LinkedIn profile link
-- **GitHub:** You're already here!
+- **LinkedIn:** https://www.linkedin.com/in/swarna-priya-3a892637b
+- **GitHub:** https://github.com/swarnasaravanan02/swarnasaravanan02
 
 ✨ *"Learning every day, designing new ideas, and building the future through technology."*
 
